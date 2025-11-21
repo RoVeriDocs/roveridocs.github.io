@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-group-roles" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Group Roles | RoVeri</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://roveridocs.github.io/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://roveridocs.github.io/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://roveridocs.github.io/docs/group-roles"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Group Roles | RoVeri"><meta data-rh="true" name="description" content="Automatically assign Discord roles based on Roblox group membership and ranks."><meta data-rh="true" property="og:description" content="Automatically assign Discord roles based on Roblox group membership and ranks."><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://roveridocs.github.io/docs/group-roles"><link data-rh="true" rel="alternate" href="https://roveridocs.github.io/docs/group-roles" hreflang="en"><link data-rh="true" rel="alternate" href="https://roveridocs.github.io/docs/group-roles" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Group Roles","item":"https://roveridocs.github.io/docs/group-roles"}]}</script><link rel="stylesheet" href="/assets/css/styles.27098e89.css">
+<script src="/assets/js/runtime~main.f3096dc6.js" defer="defer"></script>
+<script src="/assets/js/main.725db794.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/img/logo.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><div class="navbar__logo"><img src="/img/logo.svg" alt="Roveri Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/logo.svg" alt="Roveri Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">RoVeri</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/intro">Documentation</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://discord.com/oauth2/authorize?client_id=1440471634766073946&amp;permissions=8&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Add Bot<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/intro"><span title="Welcome to RoVeri" class="linkLabel_WmDU">Welcome to RoVeri</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/getting-started"><span title="Getting Started" class="linkLabel_WmDU">Getting Started</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/verification-commands"><span title="Verification Commands" class="linkLabel_WmDU">Verification Commands</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/admin-commands"><span title="Admin Commands" class="linkLabel_WmDU">Admin Commands</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/restrictions"><span title="Restrictions" class="linkLabel_WmDU">Restrictions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/docs/group-roles"><span title="Group Roles" class="linkLabel_WmDU">Group Roles</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/faq-and-troubleshooting"><span title="FAQ &amp; Troubleshooting" class="linkLabel_WmDU">FAQ &amp; Troubleshooting</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Group Roles</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Group Roles</h1></header>
+<p>Automatically assign Discord roles based on Roblox group membership and ranks.</p>
+<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>Permission Required</div><div class="admonitionContent_BuS1"><p>All commands require <strong>Administrator</strong> permissions.</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles"><code>/grouproles</code><a href="#grouproles" class="hash-link" aria-label="Direct link to grouproles" title="Direct link to grouproles" translate="no">​</a></h2>
+<p><strong>Manage Roblox group role synchronization</strong></p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overview">Overview<a href="#overview" class="hash-link" aria-label="Direct link to Overview" title="Direct link to Overview" translate="no">​</a></h2>
+<p>RoVeri offers two ways to sync Roblox groups with Discord roles:</p>
+<ol>
+<li class=""><strong>Linked Groups</strong> — Automatically sync group roles by name</li>
+<li class=""><strong>Manual Binds</strong> — Manually map specific group roles/ranks to Discord roles</li>
+</ol>
+<p>You can use both methods together for maximum flexibility!</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linked-groups">Linked Groups<a href="#linked-groups" class="hash-link" aria-label="Direct link to Linked Groups" title="Direct link to Linked Groups" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-it-works">How It Works<a href="#how-it-works" class="hash-link" aria-label="Direct link to How It Works" title="Direct link to How It Works" translate="no">​</a></h3>
+<p>Link a Roblox group and RoVeri will automatically assign Discord roles that <strong>match the Roblox role names</strong>.</p>
+<p><strong>Example:</strong></p>
+<ul>
+<li class="">Roblox group has roles: &quot;Owner&quot;, &quot;Admin&quot;, &quot;Member&quot;, &quot;Guest&quot;</li>
+<li class="">Discord has roles: &quot;Owner&quot;, &quot;Admin&quot;, &quot;Member&quot;, &quot;Guest&quot;</li>
+<li class="">Users get the matching Discord role based on their Roblox rank</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles-link"><code>/grouproles link</code><a href="#grouproles-link" class="hash-link" aria-label="Direct link to grouproles-link" title="Direct link to grouproles-link" translate="no">​</a></h3>
+<p>Link a Roblox group for automatic role synchronization.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:true</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+<li class=""><code>autocreate</code> (required) — Auto-create Discord roles matching group roles</li>
+</ul>
+<p><strong>Auto-Create Options:</strong></p>
+<p><strong><code>autocreate:true</code></strong> (Recommended)</p>
+<ul>
+<li class="">Automatically creates Discord roles for all Roblox group roles</li>
+<li class="">Maintains proper role hierarchy (highest ranks = highest Discord roles)</li>
+<li class="">Saves time setting up roles manually</li>
+<li class="">Perfect for new setups</li>
+</ul>
+<p><strong><code>autocreate:false</code></strong></p>
+<ul>
+<li class="">Links the group without creating roles</li>
+<li class="">You must manually create Discord roles with matching names</li>
+<li class="">Good if you already have roles set up</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:true</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Group Linked</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Successfully linked Roblox group 123456</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Total Roles: 8</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Auto-create: Enabled</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Roles Created: 8</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles-unlink"><code>/grouproles unlink</code><a href="#grouproles-unlink" class="hash-link" aria-label="Direct link to grouproles-unlink" title="Direct link to grouproles-unlink" translate="no">​</a></h3>
+<p>Remove the linked group.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles unlink</span><br></span></code></pre></div></div>
+<p><strong>What It Does:</strong></p>
+<ul>
+<li class="">Removes group linking</li>
+<li class="">Stops automatic role assignment</li>
+<li class="">Does NOT delete Discord roles</li>
+<li class="">Does NOT remove roles from users</li>
+</ul>
+<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>One Group Only</div><div class="admonitionContent_BuS1"><p>You can only link ONE group at a time. Use manual binds for additional groups.</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="manual-binds">Manual Binds<a href="#manual-binds" class="hash-link" aria-label="Direct link to Manual Binds" title="Direct link to Manual Binds" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-it-works-1">How It Works<a href="#how-it-works-1" class="hash-link" aria-label="Direct link to How It Works" title="Direct link to How It Works" translate="no">​</a></h3>
+<p>Manually bind specific Roblox group roles to one or more Discord roles.</p>
+<p><strong>Use Cases:</strong></p>
+<ul>
+<li class="">Link multiple groups (beyond the one linked group)</li>
+<li class="">Assign multiple Discord roles for one Roblox rank</li>
+<li class="">Use custom Discord role names that don&#x27;t match Roblox</li>
+<li class="">Bind based on rank number instead of role name</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles-manualbind"><code>/grouproles manualbind</code><a href="#grouproles-manualbind" class="hash-link" aria-label="Direct link to grouproles-manualbind" title="Direct link to grouproles-manualbind" translate="no">​</a></h3>
+<p>Create a manual role binding.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:Admin role1:@Moderator role2:@Trusted</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+<li class=""><code>userank</code> (required) — Bind by rank number instead of role name</li>
+<li class=""><code>role1</code> (required) — First Discord role to assign</li>
+<li class=""><code>grouprole</code> (optional) — Roblox role name (required if <code>userank:false</code>)</li>
+<li class=""><code>rolerank</code> (optional) — Roblox rank number 0-255 (required if <code>userank:true</code>)</li>
+<li class=""><code>role2-5</code> (optional) — Additional Discord roles</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bind-by-role-name">Bind by Role Name<a href="#bind-by-role-name" class="hash-link" aria-label="Direct link to Bind by Role Name" title="Direct link to Bind by Role Name" translate="no">​</a></h3>
+<p>Bind users with a specific Roblox role name:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:Administrator role1:@Admin role2:@Verified</span><br></span></code></pre></div></div>
+<p><strong>When to use:</strong></p>
+<ul>
+<li class="">Role names are consistent</li>
+<li class="">Easier to understand</li>
+<li class="">Most common use case</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bind-by-rank-number">Bind by Rank Number<a href="#bind-by-rank-number" class="hash-link" aria-label="Direct link to Bind by Rank Number" title="Direct link to Bind by Rank Number" translate="no">​</a></h3>
+<p>Bind users with a specific Roblox rank number (0-255):</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:true rolerank:255 role1:@Owner</span><br></span></code></pre></div></div>
+<p><strong>When to use:</strong></p>
+<ul>
+<li class="">Role names change frequently</li>
+<li class="">More precise control</li>
+<li class="">Rank 255 = Owner, Rank 0 = Guest</li>
+</ul>
+<p><strong>Roblox Rank System:</strong></p>
+<ul>
+<li class=""><code>255</code> = Owner/Creator</li>
+<li class=""><code>254-200</code> = High ranks (Admins/Co-Owners)</li>
+<li class=""><code>199-100</code> = Mid ranks (Moderators/Staff)</li>
+<li class=""><code>99-1</code> = Low ranks (Members)</li>
+<li class=""><code>0</code> = Guest/Non-member</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="multiple-discord-roles">Multiple Discord Roles<a href="#multiple-discord-roles" class="hash-link" aria-label="Direct link to Multiple Discord Roles" title="Direct link to Multiple Discord Roles" translate="no">​</a></h3>
+<p>Assign multiple Discord roles for one Roblox role:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:VIP role1:@VIP role2:@Supporter role3:@Special</span><br></span></code></pre></div></div>
+<p><strong>Use up to 5 Discord roles per bind.</strong></p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles-deletebind"><code>/grouproles deletebind</code><a href="#grouproles-deletebind" class="hash-link" aria-label="Direct link to grouproles-deletebind" title="Direct link to grouproles-deletebind" translate="no">​</a></h3>
+<p>Delete a manual role binding.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles deletebind groupid:123456 userank:false grouprole:Admin</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+<li class=""><code>userank</code> (required) — Whether the bind uses rank or name</li>
+<li class=""><code>grouprole</code> (optional) — Role name (if <code>userank:false</code>)</li>
+<li class=""><code>rolerank</code> (optional) — Rank number (if <code>userank:true</code>)</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Delete bind by role name</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles deletebind groupid:123456 userank:false grouprole:Admin</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Delete bind by rank</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles deletebind groupid:123456 userank:true rolerank:255</span><br></span></code></pre></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="viewing-bindings">Viewing Bindings<a href="#viewing-bindings" class="hash-link" aria-label="Direct link to Viewing Bindings" title="Direct link to Viewing Bindings" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grouproles-list"><code>/grouproles list</code><a href="#grouproles-list" class="hash-link" aria-label="Direct link to grouproles-list" title="Direct link to grouproles-list" translate="no">​</a></h3>
+<p>View all role bindings (linked group + manual binds).</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles list</span><br></span></code></pre></div></div>
+<p><strong>Shows:</strong></p>
+<ul>
+<li class="">Linked group information</li>
+<li class="">Auto-create status</li>
+<li class="">All manual bindings with:<!-- -->
+<ul>
+<li class="">Group ID</li>
+<li class="">Role/rank being bound</li>
+<li class="">Discord roles assigned</li>
+</ul>
+</li>
+</ul>
+<p><strong>Example Output:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Role Bindings</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Linked Group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Group ID: 123456</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Auto-create: Yes</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Manual Binds (3)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Group 123456 - Administrator → @Admin, @Staff</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Group 123456 - Rank 255 → @Owner</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Group 789012 - Member → @Partner Member</span><br></span></code></pre></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="role-assignment-logic">Role Assignment Logic<a href="#role-assignment-logic" class="hash-link" aria-label="Direct link to Role Assignment Logic" title="Direct link to Role Assignment Logic" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="priority-order">Priority Order<a href="#priority-order" class="hash-link" aria-label="Direct link to Priority Order" title="Direct link to Priority Order" translate="no">​</a></h3>
+<p>When a user verifies or updates, RoVeri assigns roles in this order:</p>
+<ol>
+<li class=""><strong>Verified Role</strong> (from <code>/config setrole</code>)</li>
+<li class=""><strong>Linked Group Role</strong> (matches user&#x27;s current group role name)</li>
+<li class=""><strong>Manual Bind Roles</strong> (all matching binds)</li>
+</ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="role-removal">Role Removal<a href="#role-removal" class="hash-link" aria-label="Direct link to Role Removal" title="Direct link to Role Removal" translate="no">​</a></h3>
+<p>RoVeri intelligently removes old roles:</p>
+<ul>
+<li class="">Only removes roles it previously assigned</li>
+<li class="">Never removes roles from other bots or manually assigned roles</li>
+<li class="">Removes linked group roles when user&#x27;s rank changes</li>
+<li class="">Removes manual bind roles that no longer apply</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="missing-roles">Missing Roles<a href="#missing-roles" class="hash-link" aria-label="Direct link to Missing Roles" title="Direct link to Missing Roles" translate="no">​</a></h3>
+<p>If a Discord role is deleted:</p>
+<ul>
+<li class="">RoVeri detects it and shows a warning</li>
+<li class="">Continues assigning other roles</li>
+<li class="">Automatically cleans up binds where all roles are deleted</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="examples--use-cases">Examples &amp; Use Cases<a href="#examples--use-cases" class="hash-link" aria-label="Direct link to Examples &amp; Use Cases" title="Direct link to Examples &amp; Use Cases" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-1-single-group-with-auto-sync">Example 1: Single Group with Auto-Sync<a href="#example-1-single-group-with-auto-sync" class="hash-link" aria-label="Direct link to Example 1: Single Group with Auto-Sync" title="Direct link to Example 1: Single Group with Auto-Sync" translate="no">​</a></h3>
+<p>You have one main Roblox group and want automatic role sync:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Link group and auto-create roles</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:true</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong></p>
+<ul>
+<li class="">All group roles created in Discord</li>
+<li class="">Users automatically get matching roles</li>
+<li class="">Roles update when ranks change</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-2-custom-role-names">Example 2: Custom Role Names<a href="#example-2-custom-role-names" class="hash-link" aria-label="Direct link to Example 2: Custom Role Names" title="Direct link to Example 2: Custom Role Names" translate="no">​</a></h3>
+<p>Your Roblox group has generic role names, but you want custom Discord names:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Link without auto-creating</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:false</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Manually bind each role to custom Discord names</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:Rank 5 role1:@Elite Member</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:Rank 4 role1:@Member</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:false grouprole:Rank 3 role1:@Trial Member</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-3-multiple-groups">Example 3: Multiple Groups<a href="#example-3-multiple-groups" class="hash-link" aria-label="Direct link to Example 3: Multiple Groups" title="Direct link to Example 3: Multiple Groups" translate="no">​</a></h3>
+<p>You have a main group and partner groups:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Link main group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:true</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Add binds for partner groups</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:789012 userank:false grouprole:Member role1:@Partner</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:555555 userank:false grouprole:VIP role1:@Allied VIP</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-4-high-rank-roles">Example 4: High Rank Roles<a href="#example-4-high-rank-roles" class="hash-link" aria-label="Direct link to Example 4: High Rank Roles" title="Direct link to Example 4: High Rank Roles" translate="no">​</a></h3>
+<p>Give special roles to high-ranking members:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Owner gets multiple roles</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:true rolerank:255 role1:@Owner role2:@Developer role3:@Admin</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># High ranks get admin roles</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:true rolerank:254 role1:@Co-Owner role2:@Admin</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:true rolerank:250 role1:@Admin</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-5-clanteam-system">Example 5: Clan/Team System<a href="#example-5-clanteam-system" class="hash-link" aria-label="Direct link to Example 5: Clan/Team System" title="Direct link to Example 5: Clan/Team System" translate="no">​</a></h3>
+<p>Multiple clans with different Discord roles:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Red Team</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:111111 userank:false grouprole:Member role1:@Red Team</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Blue Team  </span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:222222 userank:false grouprole:Member role1:@Blue Team</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Green Team</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:333333 userank:false grouprole:Member role1:@Green Team</span><br></span></code></pre></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="best-practices">Best Practices<a href="#best-practices" class="hash-link" aria-label="Direct link to Best Practices" title="Direct link to Best Practices" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="role-hierarchy">Role Hierarchy<a href="#role-hierarchy" class="hash-link" aria-label="Direct link to Role Hierarchy" title="Direct link to Role Hierarchy" translate="no">​</a></h3>
+<p>Ensure RoVeri&#x27;s role is above all roles it manages:</p>
+<ol>
+<li class="">Go to Server Settings → Roles</li>
+<li class="">Drag RoVeri&#x27;s role above group roles</li>
+<li class="">Leave admin/moderator roles above RoVeri</li>
+</ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="naming-consistency">Naming Consistency<a href="#naming-consistency" class="hash-link" aria-label="Direct link to Naming Consistency" title="Direct link to Naming Consistency" translate="no">​</a></h3>
+<p>For linked groups with <code>autocreate:false</code>:</p>
+<ul>
+<li class="">Discord role names must EXACTLY match Roblox role names</li>
+<li class="">Names are case-sensitive</li>
+<li class="">Spaces and special characters must match</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="testing">Testing<a href="#testing" class="hash-link" aria-label="Direct link to Testing" title="Direct link to Testing" translate="no">​</a></h3>
+<p>After setup:</p>
+<ol>
+<li class="">Use <code>/update</code> to refresh your own roles</li>
+<li class="">Check what roles you received</li>
+<li class="">Use <code>/grouproles list</code> to verify bindings</li>
+<li class="">Test with an alt account if possible</li>
+</ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="regular-updates">Regular Updates<a href="#regular-updates" class="hash-link" aria-label="Direct link to Regular Updates" title="Direct link to Regular Updates" translate="no">​</a></h3>
+<p>Tell users to run <code>/update</code>:</p>
+<ul>
+<li class="">After rank changes</li>
+<li class="">After joining new groups</li>
+<li class="">When new binds are added</li>
+<li class="">If roles seem incorrect</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="troubleshooting">Troubleshooting<a href="#troubleshooting" class="hash-link" aria-label="Direct link to Troubleshooting" title="Direct link to Troubleshooting" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="roles-not-assigning">Roles Not Assigning<a href="#roles-not-assigning" class="hash-link" aria-label="Direct link to Roles Not Assigning" title="Direct link to Roles Not Assigning" translate="no">​</a></h3>
+<p><strong>Check role hierarchy:</strong></p>
+<ul>
+<li class="">RoVeri must be above the roles it assigns</li>
+<li class="">Server Settings → Roles → Move RoVeri up</li>
+</ul>
+<p><strong>Check role names (linked groups):</strong></p>
+<ul>
+<li class="">Discord role name must exactly match Roblox role name</li>
+<li class="">Check for typos, extra spaces, or capitalization</li>
+</ul>
+<p><strong>Check bindings:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles list</span><br></span></code></pre></div></div>
+<p><strong>Have user update:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/update</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="auto-create-not-working">Auto-Create Not Working<a href="#auto-create-not-working" class="hash-link" aria-label="Direct link to Auto-Create Not Working" title="Direct link to Auto-Create Not Working" translate="no">​</a></h3>
+<p><strong>Verify group ID:</strong></p>
+<ul>
+<li class="">Make sure group ID is correct</li>
+<li class="">Check group exists and is public</li>
+</ul>
+<p><strong>Check permissions:</strong></p>
+<ul>
+<li class="">RoVeri needs &quot;Manage Roles&quot; permission</li>
+<li class="">Check role creation limit (max 250 roles per server)</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="wrong-roles-assigned">Wrong Roles Assigned<a href="#wrong-roles-assigned" class="hash-link" aria-label="Direct link to Wrong Roles Assigned" title="Direct link to Wrong Roles Assigned" translate="no">​</a></h3>
+<p><strong>User in wrong group:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/lookup discord user:@User</span><br></span></code></pre></div></div>
+<p>Check their Roblox profile link</p>
+<p><strong>Binds misconfigured:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles list</span><br></span></code></pre></div></div>
+<p>Verify binds are correct</p>
+<p><strong>Old roles not removed:</strong>
+User needs to update:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/update</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="multiple-role-sources">Multiple Role Sources<a href="#multiple-role-sources" class="hash-link" aria-label="Direct link to Multiple Role Sources" title="Direct link to Multiple Role Sources" translate="no">​</a></h3>
+<p>If user has roles from both linked group AND manual binds:</p>
+<ul>
+<li class="">Both will be assigned (this is normal)</li>
+<li class="">Manual binds can add extra roles</li>
+<li class="">Manual binds can override linked group roles</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="limits">Limits<a href="#limits" class="hash-link" aria-label="Direct link to Limits" title="Direct link to Limits" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Linked Groups</strong>: 1 per server</li>
+<li class=""><strong>Manual Binds</strong>: 100 per server</li>
+<li class=""><strong>Discord Roles per Bind</strong>: 5</li>
+<li class=""><strong>Total Groups Tracked</strong>: Unlimited via manual binds</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="advanced-configuration">Advanced Configuration<a href="#advanced-configuration" class="hash-link" aria-label="Direct link to Advanced Configuration" title="Direct link to Advanced Configuration" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="hybrid-setup-recommended">Hybrid Setup (Recommended)<a href="#hybrid-setup-recommended" class="hash-link" aria-label="Direct link to Hybrid Setup (Recommended)" title="Direct link to Hybrid Setup (Recommended)" translate="no">​</a></h3>
+<p>Use both linked group and manual binds:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Link main group with auto-create</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles link groupid:123456 autocreate:true</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Add manual binds for special cases</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:123456 userank:true rolerank:255 role1:@Owner role2:@Founder</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/grouproles manualbind groupid:789012 userank:false grouprole:Partner role1:@Partner Server</span><br></span></code></pre></div></div>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li class="">Automatic sync for main group</li>
+<li class="">Custom roles for high ranks</li>
+<li class="">Support for multiple groups</li>
+<li class="">Maximum flexibility</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="role-hierarchy-example">Role Hierarchy Example<a href="#role-hierarchy-example" class="hash-link" aria-label="Direct link to Role Hierarchy Example" title="Direct link to Role Hierarchy Example" translate="no">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">@Owner (managed by manual bind: rank 255)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@Co-Owner (managed by manual bind: rank 254)  </span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@Admin (linked group: &quot;Administrator&quot;)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@Moderator (linked group: &quot;Moderator&quot;)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@Member (linked group: &quot;Member&quot;)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@Verified (verified role from config)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">@everyone</span><br></span></code></pre></div></div>
+<hr>
+<p>Need help? Join our <a href="https://dsc.gg/RoVeri" target="_blank" rel="noopener noreferrer" class="">support server</a>!</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/restrictions"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Restrictions</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/faq-and-troubleshooting"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">FAQ &amp; Troubleshooting</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#grouproles" class="table-of-contents__link toc-highlight"><code>/grouproles</code></a></li><li><a href="#overview" class="table-of-contents__link toc-highlight">Overview</a></li><li><a href="#linked-groups" class="table-of-contents__link toc-highlight">Linked Groups</a><ul><li><a href="#how-it-works" class="table-of-contents__link toc-highlight">How It Works</a></li><li><a href="#grouproles-link" class="table-of-contents__link toc-highlight"><code>/grouproles link</code></a></li><li><a href="#grouproles-unlink" class="table-of-contents__link toc-highlight"><code>/grouproles unlink</code></a></li></ul></li><li><a href="#manual-binds" class="table-of-contents__link toc-highlight">Manual Binds</a><ul><li><a href="#how-it-works-1" class="table-of-contents__link toc-highlight">How It Works</a></li><li><a href="#grouproles-manualbind" class="table-of-contents__link toc-highlight"><code>/grouproles manualbind</code></a></li><li><a href="#bind-by-role-name" class="table-of-contents__link toc-highlight">Bind by Role Name</a></li><li><a href="#bind-by-rank-number" class="table-of-contents__link toc-highlight">Bind by Rank Number</a></li><li><a href="#multiple-discord-roles" class="table-of-contents__link toc-highlight">Multiple Discord Roles</a></li><li><a href="#grouproles-deletebind" class="table-of-contents__link toc-highlight"><code>/grouproles deletebind</code></a></li></ul></li><li><a href="#viewing-bindings" class="table-of-contents__link toc-highlight">Viewing Bindings</a><ul><li><a href="#grouproles-list" class="table-of-contents__link toc-highlight"><code>/grouproles list</code></a></li></ul></li><li><a href="#role-assignment-logic" class="table-of-contents__link toc-highlight">Role Assignment Logic</a><ul><li><a href="#priority-order" class="table-of-contents__link toc-highlight">Priority Order</a></li><li><a href="#role-removal" class="table-of-contents__link toc-highlight">Role Removal</a></li><li><a href="#missing-roles" class="table-of-contents__link toc-highlight">Missing Roles</a></li></ul></li><li><a href="#examples--use-cases" class="table-of-contents__link toc-highlight">Examples &amp; Use Cases</a><ul><li><a href="#example-1-single-group-with-auto-sync" class="table-of-contents__link toc-highlight">Example 1: Single Group with Auto-Sync</a></li><li><a href="#example-2-custom-role-names" class="table-of-contents__link toc-highlight">Example 2: Custom Role Names</a></li><li><a href="#example-3-multiple-groups" class="table-of-contents__link toc-highlight">Example 3: Multiple Groups</a></li><li><a href="#example-4-high-rank-roles" class="table-of-contents__link toc-highlight">Example 4: High Rank Roles</a></li><li><a href="#example-5-clanteam-system" class="table-of-contents__link toc-highlight">Example 5: Clan/Team System</a></li></ul></li><li><a href="#best-practices" class="table-of-contents__link toc-highlight">Best Practices</a><ul><li><a href="#role-hierarchy" class="table-of-contents__link toc-highlight">Role Hierarchy</a></li><li><a href="#naming-consistency" class="table-of-contents__link toc-highlight">Naming Consistency</a></li><li><a href="#testing" class="table-of-contents__link toc-highlight">Testing</a></li><li><a href="#regular-updates" class="table-of-contents__link toc-highlight">Regular Updates</a></li></ul></li><li><a href="#troubleshooting" class="table-of-contents__link toc-highlight">Troubleshooting</a><ul><li><a href="#roles-not-assigning" class="table-of-contents__link toc-highlight">Roles Not Assigning</a></li><li><a href="#auto-create-not-working" class="table-of-contents__link toc-highlight">Auto-Create Not Working</a></li><li><a href="#wrong-roles-assigned" class="table-of-contents__link toc-highlight">Wrong Roles Assigned</a></li><li><a href="#multiple-role-sources" class="table-of-contents__link toc-highlight">Multiple Role Sources</a></li></ul></li><li><a href="#limits" class="table-of-contents__link toc-highlight">Limits</a></li><li><a href="#advanced-configuration" class="table-of-contents__link toc-highlight">Advanced Configuration</a><ul><li><a href="#hybrid-setup-recommended" class="table-of-contents__link toc-highlight">Hybrid Setup (Recommended)</a></li><li><a href="#role-hierarchy-example" class="table-of-contents__link toc-highlight">Role Hierarchy Example</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Docs</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/docs/intro">Documentation</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://dsc.gg/roveri" target="_blank" rel="noopener noreferrer" class="footer__link-item">Discord<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://discord.com/oauth2/authorize?client_id=1440471634766073946&amp;permissions=8&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener noreferrer" class="footer__link-item">Add Bot<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2025 RoVeri. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

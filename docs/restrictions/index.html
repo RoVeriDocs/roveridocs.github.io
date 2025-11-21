@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-restrictions" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Restrictions | RoVeri</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://roveridocs.github.io/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://roveridocs.github.io/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://roveridocs.github.io/docs/restrictions"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Restrictions | RoVeri"><meta data-rh="true" name="description" content="Control who can verify in your server with user bans, group bans, and required groups."><meta data-rh="true" property="og:description" content="Control who can verify in your server with user bans, group bans, and required groups."><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://roveridocs.github.io/docs/restrictions"><link data-rh="true" rel="alternate" href="https://roveridocs.github.io/docs/restrictions" hreflang="en"><link data-rh="true" rel="alternate" href="https://roveridocs.github.io/docs/restrictions" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Restrictions","item":"https://roveridocs.github.io/docs/restrictions"}]}</script><link rel="stylesheet" href="/assets/css/styles.27098e89.css">
+<script src="/assets/js/runtime~main.f3096dc6.js" defer="defer"></script>
+<script src="/assets/js/main.725db794.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/img/logo.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><div class="navbar__logo"><img src="/img/logo.svg" alt="Roveri Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/logo.svg" alt="Roveri Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">RoVeri</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/intro">Documentation</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://discord.com/oauth2/authorize?client_id=1440471634766073946&amp;permissions=8&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Add Bot<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/intro"><span title="Welcome to RoVeri" class="linkLabel_WmDU">Welcome to RoVeri</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/getting-started"><span title="Getting Started" class="linkLabel_WmDU">Getting Started</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/verification-commands"><span title="Verification Commands" class="linkLabel_WmDU">Verification Commands</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/admin-commands"><span title="Admin Commands" class="linkLabel_WmDU">Admin Commands</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/docs/restrictions"><span title="Restrictions" class="linkLabel_WmDU">Restrictions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/group-roles"><span title="Group Roles" class="linkLabel_WmDU">Group Roles</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/faq-and-troubleshooting"><span title="FAQ &amp; Troubleshooting" class="linkLabel_WmDU">FAQ &amp; Troubleshooting</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Restrictions</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Restrictions</h1></header>
+<p>Control who can verify in your server with user bans, group bans, and required groups.</p>
+<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>Permission Required</div><div class="admonitionContent_BuS1"><p>All commands require <strong>Administrator</strong> permissions.</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-1"><code>/restrictions</code><a href="#restrictions-1" class="hash-link" aria-label="Direct link to restrictions-1" title="Direct link to restrictions-1" translate="no">​</a></h2>
+<p><strong>Manage verification restrictions</strong></p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="banning-users">Banning Users<a href="#banning-users" class="hash-link" aria-label="Direct link to Banning Users" title="Direct link to Banning Users" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-banuser"><code>/restrictions banuser</code><a href="#restrictions-banuser" class="hash-link" aria-label="Direct link to restrictions-banuser" title="Direct link to restrictions-banuser" translate="no">​</a></h3>
+<p>Ban a specific Roblox user from verifying in your server.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:Player123 reason:Scammer</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>username</code> (required) — Roblox username to ban</li>
+<li class=""><code>reason</code> (optional) — Reason for the ban (for your records)</li>
+</ul>
+<p><strong>What It Does:</strong></p>
+<ul>
+<li class="">Prevents the user from verifying</li>
+<li class="">Shows the ban reason if they try to verify</li>
+<li class="">Stored per-server (doesn&#x27;t affect other servers)</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:BadUser reason:Harassing members</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:Scammer reason:Trading scams</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:TrollAccount</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-unbanuser"><code>/restrictions unbanuser</code><a href="#restrictions-unbanuser" class="hash-link" aria-label="Direct link to restrictions-unbanuser" title="Direct link to restrictions-unbanuser" translate="no">​</a></h3>
+<p>Remove a user ban.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions unbanuser username:Player123</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>username</code> (required) — Roblox username to unban</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="banning-groups">Banning Groups<a href="#banning-groups" class="hash-link" aria-label="Direct link to Banning Groups" title="Direct link to Banning Groups" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-bangroup"><code>/restrictions bangroup</code><a href="#restrictions-bangroup" class="hash-link" aria-label="Direct link to restrictions-bangroup" title="Direct link to restrictions-bangroup" translate="no">​</a></h3>
+<p>Ban all members of a Roblox group from verifying.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:123456 groupname:RivalGroup</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+<li class=""><code>groupname</code> (required) — Group name for reference</li>
+</ul>
+<p><strong>What It Does:</strong></p>
+<ul>
+<li class="">Prevents members of the group from verifying</li>
+<li class="">Checks group membership during verification</li>
+<li class="">Users can verify if they leave the banned group</li>
+<li class="">Maximum of 20 banned groups per server</li>
+</ul>
+<p><strong>Use Cases:</strong></p>
+<ul>
+<li class="">Block rival/enemy groups</li>
+<li class="">Prevent raiders from joining</li>
+<li class="">Block known problematic communities</li>
+</ul>
+<p><strong>Finding Group IDs:</strong></p>
+<ol>
+<li class="">Go to the group&#x27;s Roblox page</li>
+<li class="">Look at the URL: <code>roblox.com/groups/123456/GroupName</code></li>
+<li class="">The number after <code>/groups/</code> is the group ID</li>
+</ol>
+<p><strong>Examples:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:123456 groupname:Rival Clan</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:789012 groupname:Known Raiders</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-unbangroup"><code>/restrictions unbangroup</code><a href="#restrictions-unbangroup" class="hash-link" aria-label="Direct link to restrictions-unbangroup" title="Direct link to restrictions-unbangroup" translate="no">​</a></h3>
+<p>Remove a group ban.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions unbangroup groupid:123456</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requiring-groups">Requiring Groups<a href="#requiring-groups" class="hash-link" aria-label="Direct link to Requiring Groups" title="Direct link to Requiring Groups" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-requiregroup"><code>/restrictions requiregroup</code><a href="#restrictions-requiregroup" class="hash-link" aria-label="Direct link to restrictions-requiregroup" title="Direct link to restrictions-requiregroup" translate="no">​</a></h3>
+<p>Require users to be in at least one specified Roblox group.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:123456 groupname:MyGroup</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+<li class=""><code>groupname</code> (required) — Group name for reference</li>
+</ul>
+<p><strong>What It Does:</strong></p>
+<ul>
+<li class="">Only users in one of the required groups can verify</li>
+<li class="">Great for private communities</li>
+<li class="">Users must join the group before verifying</li>
+<li class="">Maximum of 20 required groups per server</li>
+</ul>
+<p><strong>Important:</strong></p>
+<ul>
+<li class="">Users only need to be in <strong>one</strong> required group (not all)</li>
+<li class="">Add multiple required groups to give users options</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:123456 groupname:Main Group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:789012 groupname:Partner Group</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-unrequiregroup"><code>/restrictions unrequiregroup</code><a href="#restrictions-unrequiregroup" class="hash-link" aria-label="Direct link to restrictions-unrequiregroup" title="Direct link to restrictions-unrequiregroup" translate="no">​</a></h3>
+<p>Remove a group requirement.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions unrequiregroup groupid:123456</span><br></span></code></pre></div></div>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li class=""><code>groupid</code> (required) — Roblox group ID</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="listing-restrictions">Listing Restrictions<a href="#listing-restrictions" class="hash-link" aria-label="Direct link to Listing Restrictions" title="Direct link to Listing Restrictions" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restrictions-list"><code>/restrictions list</code><a href="#restrictions-list" class="hash-link" aria-label="Direct link to restrictions-list" title="Direct link to restrictions-list" translate="no">​</a></h3>
+<p>View all active restrictions for your server.</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions list</span><br></span></code></pre></div></div>
+<p><strong>Shows:</strong></p>
+<ul>
+<li class=""><strong>Banned Users</strong>: Up to 10 most recent (with reasons)</li>
+<li class=""><strong>Banned Groups</strong>: All banned groups with IDs</li>
+<li class=""><strong>Required Groups</strong>: All required groups with IDs</li>
+</ul>
+<p><strong>Example Output:</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Server Restrictions</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Banned Users (3)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Player123 (12345678) - Harassing members</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Scammer99 (23456789) - Trading scams</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">TrollAcc (34567890) - Raiding</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Banned Groups (2)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Rival Clan (123456)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Enemy Group (789012)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">Required Groups (1)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">My Community (555555)</span><br></span></code></pre></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-restrictions-work">How Restrictions Work<a href="#how-restrictions-work" class="hash-link" aria-label="Direct link to How Restrictions Work" title="Direct link to How Restrictions Work" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="verification-process">Verification Process<a href="#verification-process" class="hash-link" aria-label="Direct link to Verification Process" title="Direct link to Verification Process" translate="no">​</a></h3>
+<p>When a user tries to verify, RoVeri checks (in order):</p>
+<ol>
+<li class=""><strong>Account Age</strong> — Is account old enough?</li>
+<li class=""><strong>User Ban</strong> — Is user specifically banned?</li>
+<li class=""><strong>Banned Groups</strong> — Is user in any banned groups?</li>
+<li class=""><strong>Required Groups</strong> — Is user in at least one required group?</li>
+</ol>
+<p>If any check fails, verification is denied with specific reason.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="restriction-priorities">Restriction Priorities<a href="#restriction-priorities" class="hash-link" aria-label="Direct link to Restriction Priorities" title="Direct link to Restriction Priorities" translate="no">​</a></h3>
+<p><strong>User Bans</strong> take priority over everything:</p>
+<ul>
+<li class="">Banned user cannot verify, even if in required group</li>
+<li class="">Most restrictive option</li>
+</ul>
+<p><strong>Banned Groups</strong> checked next:</p>
+<ul>
+<li class="">Membership in any banned group blocks verification</li>
+<li class="">Even if user is in required groups</li>
+</ul>
+<p><strong>Required Groups</strong> checked last:</p>
+<ul>
+<li class="">User must be in at least one required group</li>
+<li class="">If no required groups are set, anyone can verify</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="use-cases">Use Cases<a href="#use-cases" class="hash-link" aria-label="Direct link to Use Cases" title="Direct link to Use Cases" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="case-1-public-server-with-enemy-group">Case 1: Public Server with Enemy Group<a href="#case-1-public-server-with-enemy-group" class="hash-link" aria-label="Direct link to Case 1: Public Server with Enemy Group" title="Direct link to Case 1: Public Server with Enemy Group" translate="no">​</a></h3>
+<p>You want anyone to join except members of a rival group:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/config setminage days:7</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:123456 groupname:Rival Clan</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong> Anyone can verify except rival clan members.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="case-2-private-community">Case 2: Private Community<a href="#case-2-private-community" class="hash-link" aria-label="Direct link to Case 2: Private Community" title="Direct link to Case 2: Private Community" translate="no">​</a></h3>
+<p>Only members of your group can join:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:123456 groupname:My Community</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/config setminage days:30</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong> Only group members with 30+ day accounts can verify.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="case-3-multiple-partner-groups">Case 3: Multiple Partner Groups<a href="#case-3-multiple-partner-groups" class="hash-link" aria-label="Direct link to Case 3: Multiple Partner Groups" title="Direct link to Case 3: Multiple Partner Groups" translate="no">​</a></h3>
+<p>You have several allied groups:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:111111 groupname:Main Group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:222222 groupname:Partner A</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:333333 groupname:Partner B</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong> Members of any of the three groups can verify.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="case-4-high-security">Case 4: High Security<a href="#case-4-high-security" class="hash-link" aria-label="Direct link to Case 4: High Security" title="Direct link to Case 4: High Security" translate="no">​</a></h3>
+<p>Block alts, trolls, and enemy groups:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/config setminage days:90</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:123456 groupname:Trusted Group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:789012 groupname:Known Raiders</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:Scammer123 reason:Previously banned</span><br></span></code></pre></div></div>
+<p><strong>Result:</strong> Only trusted group members with old accounts can verify, with specific exceptions.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="best-practices">Best Practices<a href="#best-practices" class="hash-link" aria-label="Direct link to Best Practices" title="Direct link to Best Practices" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documentation">Documentation<a href="#documentation" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation" translate="no">​</a></h3>
+<p>Keep track of your restrictions:</p>
+<ul>
+<li class="">Document why each group is banned</li>
+<li class="">Keep a list of banned users with reasons</li>
+<li class="">Review restrictions periodically</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="communication">Communication<a href="#communication" class="hash-link" aria-label="Direct link to Communication" title="Direct link to Communication" translate="no">​</a></h3>
+<p>Let users know requirements:</p>
+<ul>
+<li class="">Post required groups in your server</li>
+<li class="">Explain why certain groups are banned (if appropriate)</li>
+<li class="">Provide appeal process for banned users</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="regular-review">Regular Review<a href="#regular-review" class="hash-link" aria-label="Direct link to Regular Review" title="Direct link to Regular Review" translate="no">​</a></h3>
+<p>Periodically review your restrictions:</p>
+<ul>
+<li class="">Are banned groups still a problem?</li>
+<li class="">Should you unban reformed users?</li>
+<li class="">Are required groups still active?</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="combining-restrictions">Combining Restrictions<a href="#combining-restrictions" class="hash-link" aria-label="Direct link to Combining Restrictions" title="Direct link to Combining Restrictions" translate="no">​</a></h3>
+<p>Layer restrictions for best results:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Account Age + Required Group + Banned Groups = Secure server</span><br></span></code></pre></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="finding-group-information">Finding Group Information<a href="#finding-group-information" class="hash-link" aria-label="Direct link to Finding Group Information" title="Direct link to Finding Group Information" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-find-group-ids">How to Find Group IDs<a href="#how-to-find-group-ids" class="hash-link" aria-label="Direct link to How to Find Group IDs" title="Direct link to How to Find Group IDs" translate="no">​</a></h3>
+<p><strong>Method 1: Group URL</strong></p>
+<ol>
+<li class="">Go to the group&#x27;s Roblox page</li>
+<li class="">Look at URL: <code>roblox.com/groups/123456/GroupName</code></li>
+<li class="">Number after <code>/groups/</code> is the ID</li>
+</ol>
+<p><strong>Method 2: Using RoVeri</strong></p>
+<ol>
+<li class="">Have a member verify</li>
+<li class="">Use <code>/lookup discord user:@Member</code></li>
+<li class="">Check their profile link for group IDs</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="troubleshooting">Troubleshooting<a href="#troubleshooting" class="hash-link" aria-label="Direct link to Troubleshooting" title="Direct link to Troubleshooting" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="maximum-of-20-bannedrequired-groups-reached">&quot;Maximum of 20 banned/required groups reached&quot;<a href="#maximum-of-20-bannedrequired-groups-reached" class="hash-link" aria-label="Direct link to &quot;Maximum of 20 banned/required groups reached&quot;" title="Direct link to &quot;Maximum of 20 banned/required groups reached&quot;" translate="no">​</a></h3>
+<p>You&#x27;ve hit the limit. Remove unused restrictions:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions list                    # See what you have</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions unbangroup groupid:...  # Remove old bans</span><br></span></code></pre></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="group-not-found">&quot;Group not found&quot;<a href="#group-not-found" class="hash-link" aria-label="Direct link to &quot;Group not found&quot;" title="Direct link to &quot;Group not found&quot;" translate="no">​</a></h3>
+<ul>
+<li class="">Double-check the group ID</li>
+<li class="">Ensure the group exists on Roblox</li>
+<li class="">Try accessing the group&#x27;s page manually</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-says-theyre-not-in-banned-group">User says they&#x27;re not in banned group<a href="#user-says-theyre-not-in-banned-group" class="hash-link" aria-label="Direct link to User says they&#x27;re not in banned group" title="Direct link to User says they&#x27;re not in banned group" translate="no">​</a></h3>
+<ol>
+<li class="">Use <code>/lookup discord user:@User</code> to check their verification</li>
+<li class="">Use <code>/lookup roblox username:TheirUsername</code> to see their profile</li>
+<li class="">Check if they left the group recently (may need to <code>/update</code>)</li>
+</ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-cant-verify-despite-being-in-required-group">User can&#x27;t verify despite being in required group<a href="#user-cant-verify-despite-being-in-required-group" class="hash-link" aria-label="Direct link to User can&#x27;t verify despite being in required group" title="Direct link to User can&#x27;t verify despite being in required group" translate="no">​</a></h3>
+<ol>
+<li class="">Verify they&#x27;re actually in the group on Roblox</li>
+<li class="">Check if there are other restrictions blocking them:<!-- -->
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions list</span><br></span></code></pre></div></div>
+</li>
+<li class="">Check account age requirement:<!-- -->
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">/config view</span><br></span></code></pre></div></div>
+</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="limits">Limits<a href="#limits" class="hash-link" aria-label="Direct link to Limits" title="Direct link to Limits" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Banned Users</strong>: Unlimited</li>
+<li class=""><strong>Banned Groups</strong>: 20 maximum</li>
+<li class=""><strong>Required Groups</strong>: 20 maximum</li>
+</ul>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>Why Limits?</div><div class="admonitionContent_BuS1"><p>Group checks require API calls to Roblox. Limits ensure the bot stays fast and reliable for all users.</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="restriction-examples">Restriction Examples<a href="#restriction-examples" class="hash-link" aria-label="Direct link to Restriction Examples" title="Direct link to Restriction Examples" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="gaming-community">Gaming Community<a href="#gaming-community" class="hash-link" aria-label="Direct link to Gaming Community" title="Direct link to Gaming Community" translate="no">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Require membership in your game&#x27;s group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:123456 groupname:My Game Community</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Block competing game&#x27;s group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:789012 groupname:Rival Game</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="roleplay-server">Roleplay Server<a href="#roleplay-server" class="hash-link" aria-label="Direct link to Roleplay Server" title="Direct link to Roleplay Server" translate="no">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Require 60+ day accounts (prevent alts)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/config setminage days:60</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Require membership in approved RP groups</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:111111 groupname:Main RP Group</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions requiregroup groupid:222222 groupname:Allied RP</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Ban known troll groups</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:999999 groupname:Troll Group</span><br></span></code></pre></div></div>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="trading-community">Trading Community<a href="#trading-community" class="hash-link" aria-label="Direct link to Trading Community" title="Direct link to Trading Community" translate="no">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain"># Require older accounts (prevent scammer alts)</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/config setminage days:180</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Ban known scammer groups</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:123456 groupname:Scam Group 1</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions bangroup groupid:789012 groupname:Scam Group 2</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"># Ban individual scammers</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">/restrictions banuser username:KnownScammer reason:Multiple scam reports</span><br></span></code></pre></div></div>
+<hr>
+<p>Need help? Join our <a href="https://dsc.gg/RoVeri" target="_blank" rel="noopener noreferrer" class="">support server</a>!</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/admin-commands"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Admin Commands</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/group-roles"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Group Roles</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#restrictions-1" class="table-of-contents__link toc-highlight"><code>/restrictions</code></a></li><li><a href="#banning-users" class="table-of-contents__link toc-highlight">Banning Users</a><ul><li><a href="#restrictions-banuser" class="table-of-contents__link toc-highlight"><code>/restrictions banuser</code></a></li><li><a href="#restrictions-unbanuser" class="table-of-contents__link toc-highlight"><code>/restrictions unbanuser</code></a></li></ul></li><li><a href="#banning-groups" class="table-of-contents__link toc-highlight">Banning Groups</a><ul><li><a href="#restrictions-bangroup" class="table-of-contents__link toc-highlight"><code>/restrictions bangroup</code></a></li><li><a href="#restrictions-unbangroup" class="table-of-contents__link toc-highlight"><code>/restrictions unbangroup</code></a></li></ul></li><li><a href="#requiring-groups" class="table-of-contents__link toc-highlight">Requiring Groups</a><ul><li><a href="#restrictions-requiregroup" class="table-of-contents__link toc-highlight"><code>/restrictions requiregroup</code></a></li><li><a href="#restrictions-unrequiregroup" class="table-of-contents__link toc-highlight"><code>/restrictions unrequiregroup</code></a></li></ul></li><li><a href="#listing-restrictions" class="table-of-contents__link toc-highlight">Listing Restrictions</a><ul><li><a href="#restrictions-list" class="table-of-contents__link toc-highlight"><code>/restrictions list</code></a></li></ul></li><li><a href="#how-restrictions-work" class="table-of-contents__link toc-highlight">How Restrictions Work</a><ul><li><a href="#verification-process" class="table-of-contents__link toc-highlight">Verification Process</a></li><li><a href="#restriction-priorities" class="table-of-contents__link toc-highlight">Restriction Priorities</a></li></ul></li><li><a href="#use-cases" class="table-of-contents__link toc-highlight">Use Cases</a><ul><li><a href="#case-1-public-server-with-enemy-group" class="table-of-contents__link toc-highlight">Case 1: Public Server with Enemy Group</a></li><li><a href="#case-2-private-community" class="table-of-contents__link toc-highlight">Case 2: Private Community</a></li><li><a href="#case-3-multiple-partner-groups" class="table-of-contents__link toc-highlight">Case 3: Multiple Partner Groups</a></li><li><a href="#case-4-high-security" class="table-of-contents__link toc-highlight">Case 4: High Security</a></li></ul></li><li><a href="#best-practices" class="table-of-contents__link toc-highlight">Best Practices</a><ul><li><a href="#documentation" class="table-of-contents__link toc-highlight">Documentation</a></li><li><a href="#communication" class="table-of-contents__link toc-highlight">Communication</a></li><li><a href="#regular-review" class="table-of-contents__link toc-highlight">Regular Review</a></li><li><a href="#combining-restrictions" class="table-of-contents__link toc-highlight">Combining Restrictions</a></li></ul></li><li><a href="#finding-group-information" class="table-of-contents__link toc-highlight">Finding Group Information</a><ul><li><a href="#how-to-find-group-ids" class="table-of-contents__link toc-highlight">How to Find Group IDs</a></li></ul></li><li><a href="#troubleshooting" class="table-of-contents__link toc-highlight">Troubleshooting</a><ul><li><a href="#maximum-of-20-bannedrequired-groups-reached" class="table-of-contents__link toc-highlight">&quot;Maximum of 20 banned/required groups reached&quot;</a></li><li><a href="#group-not-found" class="table-of-contents__link toc-highlight">&quot;Group not found&quot;</a></li><li><a href="#user-says-theyre-not-in-banned-group" class="table-of-contents__link toc-highlight">User says they&#39;re not in banned group</a></li><li><a href="#user-cant-verify-despite-being-in-required-group" class="table-of-contents__link toc-highlight">User can&#39;t verify despite being in required group</a></li></ul></li><li><a href="#limits" class="table-of-contents__link toc-highlight">Limits</a></li><li><a href="#restriction-examples" class="table-of-contents__link toc-highlight">Restriction Examples</a><ul><li><a href="#gaming-community" class="table-of-contents__link toc-highlight">Gaming Community</a></li><li><a href="#roleplay-server" class="table-of-contents__link toc-highlight">Roleplay Server</a></li><li><a href="#trading-community" class="table-of-contents__link toc-highlight">Trading Community</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Docs</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/docs/intro">Documentation</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://dsc.gg/roveri" target="_blank" rel="noopener noreferrer" class="footer__link-item">Discord<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://discord.com/oauth2/authorize?client_id=1440471634766073946&amp;permissions=8&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener noreferrer" class="footer__link-item">Add Bot<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2025 RoVeri. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>
